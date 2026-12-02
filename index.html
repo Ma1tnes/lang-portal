@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Языковой портал — школа иностранных языков</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" data-route="home">
+        <span class="logo-mark" aria-hidden="true">ЯП</span>
+        <span class="logo-text">Языковой портал</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active" data-route="home">Главная</a>
+        <a href="#courses" class="nav-link" data-route="courses">Курсы</a>
+        <a href="#trial" class="nav-link nav-cta" data-route="trial">Записаться на бесплатный урок</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== ГЛАВНАЯ СТРАНИЦА ==================== -->
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge animate-pop">Онлайн и в малых группах</span>
+            <h1 class="hero-title">Говорите свободно — открывайте мир без границ</h1>
+            <p class="hero-subtitle">
+              «Языковой портал» помогает уверенно заговорить на английском, китайском, итальянском и испанском языках с живой практикой и поддержкой преподавателей.
+            </p>
+            <div class="hero-actions">
+              <a href="#trial" class="btn btn-primary pulse-cta" data-route="trial">
+                Записаться на бесплатный урок
+              </a>
+              <a href="#courses" class="btn btn-secondary" data-route="courses">
+                Перейти к курсам
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="floating-card card-top">
+              <strong>6–8 человек</strong>
+              <span>комфортные группы</span>
+            </div>
+            <img
+              src="media/hitrosti-kotorye-pomogut-vyuchit-anglijskij-yazyk.jpg"
+              alt="Изучение иностранных языков в Языковом портале"
+              class="hero-img"
+            />
+            <div class="floating-card card-bottom">
+              <strong>4 языка</strong>
+              <span>онлайн-интенсивы</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Преимущества школы -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Почему выбирают «Языковой портал»</h2>
+            <p>Продуманный формат обучения для комфортного и измеримого прогресса</p>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <div class="benefit-num">01</div>
+              <h3>Квалифицированные педагоги</h3>
+              <p>
+                Курсы ведут квалифицированные педагоги, многие из которых имеют опыт работы за рубежом или являются носителями языка.
+              </p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-num">02</div>
+              <h3>Гибкий график и малые группы</h3>
+              <p>
+                Возможность выбора удобного графика занятий в группах с комфортной наполняемостью (6–8 человек) или заниматься индивидуально.
+              </p>
+            </article>
+
+            <article class="benefit-card">
+              <div class="benefit-num">03</div>
+              <h3>Честные условия и скидки</h3>
+              <p>
+                Отсутствие скрытых платежей, гибкая система скидок и прозрачный расчёт стоимости обучения.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Слайдер с отзывами -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Отзывы наших слушателей</h2>
+            <p>Впечатления тех, кто уже начал обучение</p>
+          </div>
+
+          <div class="slider" id="reviewsSlider" aria-roledescription="carousel">
+            <div class="slider-viewport">
+              <div class="slider-track" id="sliderTrack">
+                <article class="review-card">
+                  <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+                  <p class="review-text">
+                    «Занимаюсь на курсе английского языка: в группе всего 7 человек, успевают спросить каждого. Через месяц перестал бояться говорить на созвонах».
+                  </p>
+                  <div class="review-author">
+                    <strong>Анна Соколова</strong>
+                    <span>Курс: Английский язык</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+                  <p class="review-text">
+                    «Очень понравился подход к китайскому языку — тоны и иероглифы объясняют понятно и системно, без зубрёжки ради галочки».
+                  </p>
+                  <div class="review-author">
+                    <strong>Дмитрий Волков</strong>
+                    <span>Курс: Китайский язык</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+                  <p class="review-text">
+                    «Готовилась к поездке в Италию: разобрали живые диалоги для отелей, ресторанов и транспорта. Чувствую себя намного увереннее».
+                  </p>
+                  <div class="review-author">
+                    <strong>Екатерина Орлова</strong>
+                    <span>Курс: Итальянский язык</span>
+                  </div>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+                  <p class="review-text">
+                    «Испанский зашёл с первого урока! Преподаватель заряжает энергией, а тарифы понятные — никаких скрытых доплат».
+                  </p>
+                  <div class="review-author">
+                    <strong>Максим Морозов</strong>
+                    <span>Курс: Испанский язык</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="slider-controls">
+              <button type="button" class="btn-icon" id="prevSlide" aria-label="Предыдущий отзыв">←</button>
+              <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Выбор отзыва"></div>
+              <button type="button" class="btn-icon" id="nextSlide" aria-label="Следующий отзыв">→</button>
+            </div>
+          </div>
+
+          <div class="center-cta">
+            <a href="#courses" class="btn btn-primary" data-route="courses">Смотреть все курсы и калькулятор</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== СТРАНИЦА «КУРСЫ» ==================== -->
+    <section id="page-courses" class="page">
+      <div class="container section">
+        <div class="section-head">
+          <h1>Актуальные курсы</h1>
+          <p>Выберите направление и рассчитайте примерную стоимость обучения на месяц</p>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid"></div>
+
+        <!-- Калькулятор стоимости -->
+        <div class="calculator-box" id="calculatorBox">
+          <div class="calc-header">
+            <h2>Калькулятор примерной стоимости курса</h2>
+            <p>Выберите курс, тариф, продолжительность занятия и количество занятий в месяц (от 8 до 15)</p>
+          </div>
+
+          <div class="calc-grid">
+            <div class="form-group">
+              <label for="calcCourse">Курс</label>
+              <select id="calcCourse">
+                <option value="english">Английский язык</option>
+                <option value="chinese">Китайский язык</option>
+                <option value="italian">Итальянский язык</option>
+                <option value="spanish">Испанский язык</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="calcTariff">Тариф</label>
+              <select id="calcTariff">
+                <option value="выгодный">Выгодный (дешевле, но без отмен и переносов)</option>
+                <option value="комфортный">Комфортный (дороже, но можно отменять уроки)</option>
+                <option value="усиленный">Усиленный (избранные преподаватели и сопровождение методиста)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="calcDuration">Продолжительность занятия</label>
+              <select id="calcDuration">
+                <option value="45">45 минут</option>
+                <option value="60" selected>60 минут</option>
+                <option value="90">90 минут</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="calcLessons">Количество занятий в месяц: <strong id="lessonsValue">10</strong></label>
+              <input type="range" id="calcLessons" min="8" max="15" value="10" step="1" />
+              <div class="range-labels">
+                <span>8</span>
+                <span>10</span>
+                <span>12</span>
+                <span>15</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-tariff-info" id="tariffDescription"></div>
+
+          <div class="calc-result">
+            <div>
+              <span class="calc-result-label">Примерная стоимость за месяц:</span>
+              <div class="calc-result-formula" id="calcFormula">760 руб. × 10 занятий</div>
+            </div>
+            <div class="calc-result-price" id="calcTotal">7 600 руб.</div>
+            <a href="#trial" class="btn btn-primary" data-route="trial">Записаться на бесплатный урок</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СТРАНИЦА ЗАПИСИ НА БЕСПЛАТНЫЙ УРОК ==================== -->
+    <section id="page-trial" class="page">
+      <div class="container section narrow-container">
+        <div class="section-head">
+          <h1>Запись на бесплатный урок</h1>
+          <p>Заполните форму — мы свяжемся с вами и подберём удобное время для пробного занятия</p>
+        </div>
+
+        <form class="trial-form" id="trialForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">ФИО <span class="req">*</span></label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Иванов Иван Иванович"
+              autocomplete="name"
+              required
+            />
+            <span class="error-msg" id="fullNameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Телефон <span class="req">*</span></label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+7(999)-123-45-67"
+              autocomplete="tel"
+              required
+            />
+            <span class="error-msg" id="phoneError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Электронная почта <span class="req">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@mail.ru"
+              autocomplete="email"
+              required
+            />
+            <span class="error-msg" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="courseSelect">Выбор курса <span class="req">*</span></label>
+            <select id="courseSelect" name="course" required>
+              <option value="">Выберите курс...</option>
+              <option value="Английский язык">Английский язык</option>
+              <option value="Китайский язык">Китайский язык</option>
+              <option value="Итальянский язык">Итальянский язык</option>
+              <option value="Испанский язык">Испанский язык</option>
+            </select>
+            <span class="error-msg" id="courseError" role="alert"></span>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="consent" name="consent" required />
+              <span>Я даю согласие на обработку персональных данных <span class="req">*</span></span>
+            </label>
+            <span class="error-msg" id="consentError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full pulse-cta">Записаться</button>
+
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+        </form>
+
+        <div class="saved-applications" id="savedApplicationsBox" hidden>
+          <div class="saved-head">
+            <h2>Сохранённые заявки</h2>
+            <button type="button" class="btn-link" id="clearApplicationsBtn">Очистить список</button>
+          </div>
+          <ul id="applicationsList" class="applications-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">ЯП</span>
+          <span class="logo-text">Языковой портал</span>
+        </div>
+        <p class="footer-desc">
+          Онлайн- и групповые курсы иностранных языков с понятными тарифами и вниманием к каждому слушателю.
+        </p>
+      </div>
+
+      <div>
+        <h3>Навигация</h3>
+        <ul class="footer-links">
+          <li><a href="#home" data-route="home">Главная</a></li>
+          <li><a href="#courses" data-route="courses">Курсы</a></li>
+          <li><a href="#trial" data-route="trial">Запись на бесплатный урок</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Контактная информация</h3>
+        <ul class="footer-contacts">
+          <li><strong>Адрес:</strong> г. Барнаул, ул. Тверская, д. 12, оф. 304</li>
+          <li><strong>Телефон:</strong> <a href="tel:+73851234567">+7 (385) 123-45-67</a></li>
+          <li><strong>E-mail:</strong> <a href="mailto:info@langportal.ru">info@langportal.ru</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> «Языковой портал». Все права защищены.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
